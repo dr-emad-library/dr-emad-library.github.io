@@ -136,7 +136,7 @@ body:not(.ed) .edonly{display:none!important}
     <li><a href="#featured" data-go="featured" data-i="nav_featured">کتێبە دیارەکان</a></li>
     <li><a href="#books" data-go="books" data-i="nav_books">هەموو کتێبەکان و گەڕان</a></li>
     <li><a href="#shamela" data-go="shamela" data-i="nav_shamela">کتێبخانەی شاملە (ئۆنلاین)</a></li>
-    <li><a href="#out" data-go="out" data-i="nav_out">کتێبە نەبەردەستەکان</a></li>
+    <li><a href="#out" data-go="out" data-i="nav_out">ئەو کتێبانەی بەردەست نین</a></li>
     <li><a href="#doctor" data-go="doctor" data-i="nav_doctor">دکتۆر عماد گوانی</a></li>
     <li class="edonly"><a href="#admin" data-go="admin" data-i="nav_admin">بەڕێوەبردن</a></li>
     <li><a href="#about" data-go="about" data-i="nav_about">دەربارە و پەیوەندی</a></li>
@@ -727,7 +727,7 @@ document.addEventListener('click',e=>{if(e.target.closest('button,a,[data-k],lab
 
 const T={ku:{
 brand:'کتێبخانەی دکتۆر عماد گوانی',home:'پەڕەی سەرەکی',menu:'مینیو',close:'داخستن',menuCats:'بەشەکان',
-nav_sections:'بەشە سەرەکییەکان',nav_featured:'کتێبە دیارەکان',nav_books:'هەموو کتێبەکان و گەڕان',nav_out:'کتێبە نەبەردەستەکان',nav_doctor:'دکتۆر عماد گوانی',nav_gallery:'وێنەکانی کتێبخانە',nav_admin:'بەڕێوەبردن',nav_about:'دەربارە و پەیوەندی',
+nav_sections:'بەشە سەرەکییەکان',nav_featured:'کتێبە دیارەکان',nav_books:'هەموو کتێبەکان و گەڕان',nav_out:'ئەو کتێبانەی بەردەست نین',nav_doctor:'دکتۆر عماد گوانی',nav_gallery:'وێنەکانی کتێبخانە',nav_admin:'بەڕێوەبردن',nav_about:'دەربارە و پەیوەندی',
 kick:'کتێبخانەیەکی گشتگیر بۆ زانستە ئیسلامییەکان',
 lead:'سەدان سەرچاوەی ڕەسەن لە هەموو بوارەکانی زانستی ئیسلامی، لە قورئان و تەفسیرەوە تا فەرموودە، عەقیدە، فیقه، سیرە، مێژوو و زمانی عەرەبی. بگەڕێ، بەشەکان ببینە و بزانە کام کتێب ئێستا لە کتێبخانەدا بەردەستە.',
 ph_hero:'ناوی کتێب یان نووسەر بنووسە…',searchBtn:'گەڕان',sugg:'پێشنیار:',st_books:'کتێب',st_cats:'بەشی سەرەکی',st_authors:'نووسەر',st_avail:'ئێستا بەردەستە',
@@ -742,7 +742,7 @@ empty_t:'هیچ کتێبێک نەدۆزرایەوە',empty_p:'وشەیەکی ت�
 avail:'بەردەستە',outShort:'ئێستا بەردەست نییە',outLong:'ئێستا بەردەست نییە لە کتێبخانە',vol:'بەرگ',contemporary:'هاوچەرخ',hijri:'{n}ی کۆچی',
 d_author:'نووسەر',d_death:'ساڵی وەفات',d_lang:'زمان',d_vols:'ژمارەی بەرگ',d_shelf:'شوێن لە کتێبخانە',shelfP:'ڕەفەی',d_status:'دۆخ',d_since:'براوە لە',d_by:'لەلای',d_note:'تێبینی',
 copy:'کۆپیکردنی زانیاری',copied:'کۆپی کرا',copyFail:'کۆپیکردن لێرە ڕێگەی پێ نەدرا',shamela:'گەڕان لە ماڵپەڕی شاملە',related:'کتێبی تر لە هەمان بەش',
-a_loanT:'تۆمارکردنی بردنی ئەم کتێبە',a_name:'ناوی ئەو کەسەی بردوویەتی',a_note:'تێبینی (ئارەزوومەندانە)',a_loanBtn:'نیشانکردن وەک نەبەردەست',a_return:'گەڕایەوە بۆ کتێبخانە',
+a_loanT:'تۆمارکردنی بردنی ئەم کتێبە',a_name:'ناوی ئەو کەسەی بردوویەتی',a_note:'تێبینی (ئارەزوومەندانە)',a_loanBtn:'نیشانکردن وەک بەردەست نییە',a_return:'گەڕایەوە بۆ کتێبخانە',
 a_private:'ناوی بردەر تەنها بۆ بەڕێوەبەران دیارە.',a_needName:'تکایە ناوی بردەر بنووسە.',a_err:'پاشەکەوت نەکرا، دووبارە هەوڵ بدەوە.',a_wait:'چاوەڕێ بکە…',
 out_t:'ئەو کتێبانەی ئێستا لە کتێبخانە نین',out_p:'ئەو کتێبانەی کەسێک بردوونی و ئێستا کاریان لەسەر دەکات، لەگەڵ ئەو کتێبانەی لە کتێبخانەدا نین.',
 out_empty:'ئێستا هەموو کتێبەکان لە کتێبخانەدان.',statusWait:'دۆخی کتێبەکان بار دەکرێت…',statusNo:'دۆخی بەردەستبوونی کتێبەکان ئێستا نەگەیشت.',statusSlow:'دۆخی کتێبەکان هێشتا نەگەیشتووە، لەوانەیە نوێ نەبێت.',
